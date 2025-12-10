@@ -1,0 +1,214 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 10px;
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    background-color: rgb(230, 229, 229);
+}
+
+
+header {
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 2rem 0;
+    color: #34495e;
+    text-shadow: 1px 1px 2px #bdc3c7;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border: 1px solid black;
+    margin-top: 2rem;
+    margin-bottom: 10px;
+    align-items: center;
+    background-color: rgb(242, 241, 241);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 10rem;
+    justify-content: center;
+    margin-top: 2rem;
+    list-style: none;
+    font-size: large;
+    margin-left: auto;
+    gap: 4rem;
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: 0.25s ease;
+}
+
+nav input {
+    margin-left: auto; 
+    width: 100px;
+    height: 30px;
+    text-align: center;
+}
+
+#home {
+    background-color: rgb(242, 241, 241);
+    padding: 2rem;
+    border: 1px solid black;
+    max-width: 800px;
+    height: 400px;
+    margin: 3rem auto;
+    padding: 3rem 4rem;
+    border-radius: 20px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+#home section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: x-large;
+    margin-top: 8rem;
+    font-size: 2.3rem;
+    margin: 0 0 1rem;
+    color: #2c3e50;
+    font-weight: bold;
+    
+}
+
+#home p {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5rem;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    margin: 1.5rem 0;
+    margin-top: 100px;
+    color: #555;
+}
+
+nav a:hover {
+    background-color: rgb(200, 200, 200);
+    transition: 0.2s;
+    text-decoration: underline;
+}
+
+nav input:hover {
+    transform: scale(1.1);
+    transition: 0.2s ease;
+}
+
+.latt header {
+    color: rgb(25, 0, 255);
+    text-decoration: underline;
+}
+
+.latt p {
+    text-align: center;
+}
+
+.latt #quiz-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    background-color: #ecf0f1;
+}
+
+
+.latt #answers {
+    display: flex;
+    gap: 10px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.medel header {
+    color: darkorange;
+    text-decoration: underline;
+}
+
+.medel p {
+    text-align: center;
+}
+
+.medel #quiz-container {
+   display: flex;
+    flex-direction: column;
+    align-items: center; 
+    border-color: orange;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    background-color: #ecf0f1;
+}
+
+
+.medel #answers {
+    display: flex;
+    gap: 10px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.svar header {
+    color: darkred;
+    text-decoration: underline;
+}
+
+.svar p {
+    text-align: center;
+}
+
+.svar #quiz-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-color: red;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    background-color: #ecf0f1;
+}
+
+
+.svar #answers {
+    display: flex;
+    gap: 10px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+#answers button {
+    display: block;
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 10px;
+    background-color: #3498db;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#answers button:hover {
+    background-color: #2980b9;
+}
+
